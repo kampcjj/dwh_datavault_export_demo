@@ -1,7 +1,3 @@
-Hieronder vind je een voorstel voor de inhoud van je `README.md` die aansluit bij het doel, de werkwijze en bestandsstructuur van jouw demo-project.[1]
-
-***
-
 # Data Vault Demo: Van Flatfile naar Dagelijkse Export
 
 Dit project demonstreert hoe je een dagelijkse flatfile-aanlevering omzet naar een Data Vault-model en vervolgens weer een export maakt die de originele levering benadert. De mapping is transparant en in Excel voorbereid, zodat business analisten kunnen meekijken en sturen.
