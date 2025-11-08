@@ -1,0 +1,4 @@
+customer_id,name,city,country,load_dts
+1,Jan Jansen,Arnhem,NL,2025-10-24T12:00:00
+2,Marie Dubois,Paris,FR,2025-10-25T12:00:00
+3,John Smith,London,UK,2025-10-25T12:00:00
